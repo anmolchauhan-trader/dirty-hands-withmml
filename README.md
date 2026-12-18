@@ -2,7 +2,7 @@
 just practicing ML with some random  projects 
 
 
-Ouput of transformner:
+Ouput of transformer:
 
 
 oJ
